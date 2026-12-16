@@ -32,4 +32,4 @@ Fields: email (required), role (required, eight options from founder to student)
 
 ## Product claims versus implementation
 
-Statements about voice control, multi-calendar conflict checks and insights are marketing copy describing the product. The website does not implement any of them; it demonstrates them with scripted animation. This repository documents the website only.
+Statements about voice control, multi-calendar conflict checks and insights are marketing copy describing the product. The website does not implement any of them; it illustrates them with scripted animation. This repository documents the website only.
