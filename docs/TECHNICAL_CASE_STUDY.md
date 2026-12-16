@@ -2,7 +2,7 @@
 
 ## Summary
 
-Kalendra's website is a static single-page React application whose job is to explain an unreleased AI scheduling assistant and collect early-access sign-ups. Its distinguishing engineering is the animation: six chat bubbles, a branching integrations diagram, a glass-lens ticker, a scrolling chip wall and a looping logo, all produced with code rather than video.
+Kalendra's website is a static single-page React application whose job is to explain an AI scheduling assistant and collect early-access sign-ups. Its distinguishing engineering is the animation: six chat bubbles, a branching integrations diagram, a glass-lens ticker, a scrolling chip wall and a looping logo, all produced with code rather than video.
 
 Live: [getkalendra.com](https://getkalendra.com/)
 
